@@ -1,1 +1,12 @@
 Welcome to the rarebnb wiki!
+
+# Rarebnb Proposal
+
+[Rarebnb Heroku]()
+
++ [MVP list](mvp-list)
++ [Schema](schema)
++ [Routes](routes)
++ [Sample State](sample-state)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframes](wireframes)
