@@ -5,7 +5,7 @@ Welcome to the rarebnb wiki!
 [Rarebnb Heroku]()
 
 + [MVP list](mvp-list)
-+ [Schema](schema)
++ [Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
