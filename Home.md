@@ -8,5 +8,5 @@ Welcome to the rarebnb wiki!
 + [Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [Component Hierarchy](component-hierarchy-with-wireframes)
++ [Wireframes](component-hierarchy-with-wireframes)
