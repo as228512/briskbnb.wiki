@@ -2,7 +2,7 @@ Welcome to the rarebnb wiki!
 
 # Rarebnb Proposal
 
-[Rarebnb Heroku]()
+[Briskbnb Heroku]()
 
 + [MVP list](mvp-list)
 + [Schema](database-schema)
