@@ -52,7 +52,7 @@
 + `CommentsIndex`
   + `CommentsIndexItem`
 
-[Home index container](https://imgur.com/a/dDyqLzg)
+[Home show](https://imgur.com/a/dDyqLzg)
 
 ---
 
