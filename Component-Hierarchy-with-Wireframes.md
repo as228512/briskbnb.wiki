@@ -30,10 +30,10 @@
   + `UserSearchBarIndex`
     + `UserSearchBarIndexItem`
 
-[Dash board](https://imgur.com/a/D4sf1Kk) **/**
-[Dash board (logged in)](https://imgur.com/a/5373NnC) **/**
-[Location index container](https://imgur.com/a/wVAK3zG) **/**
-[User search bar container](https://imgur.com/a/xqycli5) **/**
+![Dash board](https://i.imgur.com/ywKiWvK.png) **/**
+![Dash board (logged in)](https://i.imgur.com/Wvz2F9J.png) **/**
+![Location index container](https://i.imgur.com/Vy7SIsA.png) **/**
+![User search bar container](https://i.imgur.com/GM5EQ8C.png) **/**
 
 
 ---
@@ -43,7 +43,7 @@
   + `HomesIndex`
     + `HomesIndexItem`
 
-[Homes index container](https://imgur.com/a/QOz4bUS)
+![Homes index container](https://i.imgur.com/Xru3rUy.png)
 
 ---
 
@@ -52,7 +52,7 @@
 + `CommentsIndex`
   + `CommentsIndexItem`
 
-[Home show](https://imgur.com/a/dDyqLzg)
+![Home show](https://i.imgur.com/XqAPJOF.png)
 
 ---
 
@@ -61,7 +61,7 @@
   + `TripsIndex`
     + `TripsIndexItem`
 
-[Trips index container](https://imgur.com/a/F3yjOFg)
+![Trips index container](https://i.imgur.com/NTAZrgX.png)
 
 ---
 
@@ -70,7 +70,7 @@
   + `UserSearchIndex`
     + `UserSearchIndexItem`
 
-[User search index container nav](https://imgur.com/a/VU66Qm9)
+![User search index container nav](https://i.imgur.com/WO86BK7.png)
 
 ---
 
@@ -79,4 +79,4 @@
   + `UserSearchIndex`
     + `UserSearchIndexItem`
 
-[User search index container nav (logged-in)](https://imgur.com/a/c3O50y3)
+![User search index container nav](https://imgur.com/a/c3O50y3)
