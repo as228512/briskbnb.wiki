@@ -11,6 +11,7 @@
   + `SessionForm`
 
 [Session form container](https://imgur.com/a/8nnbzpC)
+![Session form container](https://i.imgur.com/RIoN5mG.png)
 
 ---
 
