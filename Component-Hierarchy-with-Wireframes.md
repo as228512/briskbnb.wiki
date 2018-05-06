@@ -10,7 +10,6 @@
 + `SessionFormContainer`
   + `SessionForm`
 
-[Session form container](https://imgur.com/a/8nnbzpC)
 ![Session form container](https://i.imgur.com/RIoN5mG.png)
 
 ---
@@ -19,7 +18,7 @@
 + `SignUpFormContainer`
   + `SignUpForm`
 
-[Sign up form container](https://imgur.com/a/ZGlpmRk)
+![Sign up form container](https://i.imgur.com/oxGSBsQ.png)
 
 ---
 
