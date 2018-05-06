@@ -2,32 +2,33 @@
 # Briskbnb Routes
 
 ## Frontend Routes
-+ `/login`
-+ `/signup`
-+ `/feed` - chirp feed, homepage
-+ `/chirps/new` - create a chirp
-+ `/chirps/:chirpId` - chirp show
-+ `/chirps/:chirpId/edit` - update a chirp
++ `/login` - user login (form)
++ `/signup` - user signup (form)
++ `/frontpage` - homepage / locations index
++ `/homes - home index
++ `/homes/:homeId - home show / bookings (form) / reviews
++ `/trips` - trip index
 
 ---
 
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information for the User Search feature
-+ `POST /api/users` - sign up
-+ `POST /api/users` - sign up
-+ `POST /api/users` - sign up
-+ `POST /api/users` - sign up
 + `POST /api/users` - sign up
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `sessions`
++ `POST /api/session` - create a new session (login / sign up)
++ `DELETE /api/session` - destroy an existing session (logout)
 
-### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes` - unlike a chirp
+### `reviews`
++ `POST /api/reviews` - creates a review
+
+### `locations`
++ `GET /api/locations` - locations index (shown on homepage)
+
+### `homes`
++ `GET /api/homes` - homes index
++ `GET /api/homes/:id` - shows specific home information / bookings form / reviews
+
+### `trips`
++ `GET /api/trips` - trips index
