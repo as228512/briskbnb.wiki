@@ -79,4 +79,4 @@
   + `UserSearchIndex`
     + `UserSearchIndexItem`
 
-![User search index container nav](https://imgur.com/a/c3O50y3)
+![User search index container nav](https://i.imgur.com/BSdWj12.png)
