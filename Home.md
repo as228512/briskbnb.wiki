@@ -1,6 +1,6 @@
 Welcome to the rarebnb wiki!
 
-# Rarebnb Proposal
+# Briskbnb Proposal
 
 [Briskbnb Heroku]()
 
