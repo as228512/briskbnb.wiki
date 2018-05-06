@@ -10,7 +10,7 @@
 + `SessionFormContainer`
   + `SessionForm`
 
-![session-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_session_page.png)
+[Session form container](https://imgur.com/a/8nnbzpC)
 
 ---
 
@@ -18,7 +18,7 @@
 + `SignUpFormContainer`
   + `SignUpForm`
 
-![session-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_session_page.png)
+[Sign up form container](https://imgur.com/a/ZGlpmRk)
 
 ---
 
@@ -30,12 +30,11 @@
   + `UserSearchBarIndex`
     + `UserSearchBarIndexItem`
 
-[User Search Bar](https://imgur.com/a/xqycli5)
-![dashboard](https://imgur.com/a/xqycli5)
-![dashboard](https://imgur.com/a/D4sf1Kk)
-![dashboard](https://imgur.com/a/5373NnC)
-![dashboard](https://imgur.com/a/wVAK3zG)
-![dashboard](https://imgur.com/a/xqycli5)
+[Dash board](https://imgur.com/a/D4sf1Kk)
+[Dash board (logged in)](https://imgur.com/a/5373NnC)
+[Location index container](https://imgur.com/a/wVAK3zG)
+[User search bar container](https://imgur.com/a/xqycli5)
+
 
 ---
 
@@ -44,7 +43,7 @@
   + `HomesIndex`
     + `HomesIndexItem`
 
-![chirp-show](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_show_chirp_page.png)
+[Homes index container](https://imgur.com/a/QOz4bUS)
 
 ---
 
@@ -54,7 +53,7 @@
 + `CommentsIndex`
   + `CommentsIndexItem`
 
-![chirp-show](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_show_chirp_page.png)
+[Home index container](https://imgur.com/a/dDyqLzg)
 
 ---
 
@@ -63,7 +62,7 @@
   + `TripsIndex`
     + `TripsIndexItem`
 
-![chirp-show](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_show_chirp_page.png)
+[Trips index container](https://imgur.com/a/F3yjOFg)
 
 ---
 
@@ -72,7 +71,7 @@
   + `UserSearchIndex`
     + `UserSearchIndexItem`
 
-![user-search](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_user_search.png)
+[User search index container nav](https://imgur.com/a/VU66Qm9)
 
 ---
 
@@ -81,4 +80,4 @@
   + `UserSearchIndex`
     + `UserSearchIndexItem`
 
-![user-search](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_user_search.png)
+[User search index container nav (logged-in)](https://imgur.com/a/c3O50y3)
