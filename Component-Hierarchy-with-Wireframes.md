@@ -30,10 +30,10 @@
   + `UserSearchBarIndex`
     + `UserSearchBarIndexItem`
 
-[Dash board](https://imgur.com/a/D4sf1Kk)
-[Dash board (logged in)](https://imgur.com/a/5373NnC)
-[Location index container](https://imgur.com/a/wVAK3zG)
-[User search bar container](https://imgur.com/a/xqycli5)
+[Dash board](https://imgur.com/a/D4sf1Kk) **/**
+[Dash board (logged in)](https://imgur.com/a/5373NnC) **/**
+[Location index container](https://imgur.com/a/wVAK3zG) **/**
+[User search bar container](https://imgur.com/a/xqycli5) **/**
 
 
 ---
