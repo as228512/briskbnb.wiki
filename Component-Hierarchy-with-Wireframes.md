@@ -48,8 +48,7 @@
 ---
 
 ## Home Show
-+ `HomeIndexContainer`
-  + `BookingsForm`
++ `BookingsFormContainer`
 + `CommentsIndex`
   + `CommentsIndexItem`
 
