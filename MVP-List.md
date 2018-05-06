@@ -7,7 +7,7 @@ Briskbnb, an Airbnb clone, is a place people list their space, and book unique l
 2. **New account creation, login, and guest/demo login**
     * Users can sign up, sign in, and log out
     * Users can use a demo login to test out the site
-    * Users cannot use certain features without logging in first(i.e. uploading photos, follow users, etc.)
+    * Users cannot use certain features without logging in first(i.e. bookings, leaving reviews, etc.)
 
 3. **Locations**
     * Users can view a list of locations
