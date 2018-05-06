@@ -1,6 +1,6 @@
 # MVP list
 
-Briskbnb, an Airbnb clone, is a place people list their space, and book unique lodging, in cold climate locations around the world.
+Briskbnb, an Airbnb clone, is a place people list their space, and book unique lodgings, in cool climate locations around the world.
 
 1. **Hosting on Heroku**
 
