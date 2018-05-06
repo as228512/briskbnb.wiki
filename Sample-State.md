@@ -23,19 +23,19 @@
     users: {
       11: {
         id: 11,
-        username: "one_chill_dude"
+        username: "one_chill_dude",
       }
       23: {
         id: 23,
-        username: "frosty"
+        username: "frosty",
       },
       25: {
         id: 25,
-        username: "ice_queen"
+        username: "ice_queen",
       },
       57: {
         id: 57,
-        username: "snow_bro"
+        username: "snow_bro",
       }
     }
   },
