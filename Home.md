@@ -1,4 +1,4 @@
-Welcome to the rarebnb wiki!
+Welcome to the Briskbnb wiki!
 
 # Briskbnb Proposal
 
