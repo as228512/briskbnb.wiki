@@ -30,6 +30,7 @@
   + `UserSearchBarIndex`
     + `UserSearchBarIndexItem`
 
+[User Search Bar](https://imgur.com/a/xqycli5)
 ![dashboard](https://imgur.com/a/xqycli5)
 ![dashboard](https://imgur.com/a/D4sf1Kk)
 ![dashboard](https://imgur.com/a/5373NnC)
