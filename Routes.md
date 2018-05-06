@@ -1,11 +1,10 @@
 ---
-# Bluebird Routes
+# Briskbnb Routes
 
 ## Frontend Routes
 + `/login`
 + `/signup`
 + `/feed` - chirp feed, homepage
-+ `/users/:userId` - user profile
 + `/chirps/new` - create a chirp
 + `/chirps/:chirpId` - chirp show
 + `/chirps/:chirpId/edit` - update a chirp
@@ -16,6 +15,10 @@
 
 ### `users`
 + `GET /api/users` - returns the user information for the User Search feature
++ `POST /api/users` - sign up
++ `POST /api/users` - sign up
++ `POST /api/users` - sign up
++ `POST /api/users` - sign up
 + `POST /api/users` - sign up
 
 ### `chirps`
