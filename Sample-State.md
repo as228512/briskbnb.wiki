@@ -6,37 +6,73 @@
         id: 1,
         body: "This home was fantastic, just what the kids and I needed!",
         author_id: 11,
-        rating: 5,
+        rating: 5
       },
       2: {
         id: 2,
         body: "The view this home had was simply breathtaking, will be coming again!",
         author_id: 12,
-        rating: 4,
+        rating: 4
       },
       3: {
         id: 3,
         body: "The ski slope was just a mile away, great area",
         author_id: 13,
-        rating: 4,
+        rating: 4
       }
     },
     users: {
       11: {
         id: 11,
-        username: "one_chill_dude",
+        username: "one_chill_dude"
       }
       23: {
         id: 23,
-        username: "frosty",
+        username: "frosty"
       },
       25: {
         id: 25,
-        username: "ice_queen",
+        username: "ice_queen"
       },
       57: {
         id: 57,
-        username: "snow_bro",
+        username: "snow_bro"
+      }
+    },
+    locations: {
+      11: {
+        id: 1,
+        lat: 43.2203,
+        lng: 142.8635,
+        picture_url: "a_real_image_url"
+      }
+      23: {
+        id: 2,
+        lat: 43.2203,
+        lng: 142.8635,
+        picture_url: "a_real_image_url_2"
+      }
+    },
+    homes: {
+      9: {
+        id: 9,
+        lat: 43.2203,
+        lng: 142.8635,
+        picture_url: "a_real_image_url"
+      }
+      10: {
+        id: 10,
+        lat: 43.2203,
+        lng: 142.8635,
+        picture_url: "a_real_image_url_2"
+      }
+    },
+    bookings: {
+      33: {
+        id: 9,
+      }
+      34: {
+        id: 10,
       }
     }
   },
