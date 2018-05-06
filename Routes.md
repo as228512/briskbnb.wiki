@@ -5,8 +5,8 @@
 + `/login` - user login (form)
 + `/signup` - user signup (form)
 + `/frontpage` - homepage / locations index
-+ `/homes - home index
-+ `/homes/:homeId - home show / bookings (form) / reviews
++ `/homes` - home index
++ `/homes/:homeId` - home show / bookings (form) / reviews
 + `/trips` - trip index
 
 ---
