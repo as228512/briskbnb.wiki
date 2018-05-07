@@ -48,6 +48,4 @@ column name | data type | details
 ------------|-----------|-----------------------
 id | integer | not null, primary key
 picture_url | string
-booking_id | integer | not null, foreign key (references bookings), indexed
-home_id | integer | not null, foreign key (references homes, through bookings), indexed
-user_id | integer | not null, foreign key (references users, through bookings), indexed
+booking_id | integer | not null, foreign key (references homes & users, through bookings), indexed
