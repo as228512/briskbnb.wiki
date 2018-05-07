@@ -83,10 +83,12 @@
       33: {
         id: 9,
         booking_id: 9,
+        picture_url: "a_real_image_url"
       }
       34: {
         id: 10,
-        booking_id: 9,
+        booking_id: 10,
+        picture_url: "a_real_image_url"
       }
     }
   },
