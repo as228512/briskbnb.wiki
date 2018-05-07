@@ -5,19 +5,19 @@
       1: {
         id: 1,
         body: "This home was fantastic, just what the kids and I needed!",
-        author_id: 11,
+        user_id: 11,
         rating: 5
       },
       2: {
         id: 2,
         body: "The view this home had was simply breathtaking, will be coming again!",
-        author_id: 12,
+        user_id: 12,
         rating: 4
       },
       3: {
         id: 3,
         body: "The ski slope was just a mile away, great area",
-        author_id: 13,
+        user_id: 13,
         rating: 4
       }
     },
@@ -70,9 +70,23 @@
     bookings: {
       33: {
         id: 9,
+        user_id: 11,
+        home_id: 9
       }
       34: {
         id: 10,
+        user_id: 25,
+        home_id: 10
+      }
+    },
+    trips: {
+      33: {
+        id: 9,
+        booking_id: 9,
+      }
+      34: {
+        id: 10,
+        booking_id: 9,
       }
     }
   },
