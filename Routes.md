@@ -22,6 +22,8 @@
 
 ### `reviews`
 + `POST /api/reviews` - creates a review
++ `PATCH /api/reviews` - edits a review
++ `DELETE /api/reviews` - destroys a review
 
 ### `locations`
 + `GET /api/locations` - locations index (shown on homepage)
