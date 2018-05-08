@@ -30,5 +30,10 @@
 + `GET /api/homes` - homes index
 + `GET /api/homes/:id` - shows specific home information / bookings form / reviews
 
+### `bookings`
++ `POST /api/bookings` - creates a booking
++ `PATCH /api/bookings` - updates a booking
++ `DELETE /api/bookings` - destroys a booking
+
 ### `trips`
 + `GET /api/trips` - trips index
