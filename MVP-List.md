@@ -4,24 +4,26 @@ Briskbnb, an Airbnb clone, is a place people list their space, and book unique l
 
 1. **Hosting on Heroku**
 
-2. **New account creation, login, and guest/demo login**
+2. **Production README**
+
+3. **New account creation, login, and guest/demo login**
     * Users can sign up, sign in, and log out
     * Users can use a demo login to test out the site
     * Users cannot use certain features without logging in first (i.e. bookings, leaving reviews, etc.)
 
-3. **Locations**
+4. **Locations**
     * Users can view a list of locations
     * Users can view a list of homes
 
-4. **Bookings**
+5. **Bookings**
     * Logged in users can book homes
     * Logged in users can view future/past bookings in trips
     * Logged in users can request a specific date range
 
-5. **Locations search**
+6. **Locations search**
     * Users can search for different locations via any search bar
     * Users can search using Google Maps embedded map
 
-6. **Reviews**
+7. **Reviews**
     * Logged in users can leave reviews concerning previously visited homes 
     * Logged in users can leave ratings concerning previously visited homes
